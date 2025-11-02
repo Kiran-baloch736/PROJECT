@@ -1,0 +1,9 @@
+The Purpose of our proposed model is to automatically detect the blurry effects in image. Since human efforts in detecting the blurry features took time when reading hundred files in a folder, our proposed system will be capable enough to detect blurry effects in no time.
+The scope of our proposed title lies in the domain of application of machine learning algorithms in image processing. It works using the total variance of Laplacian to measure sharpness of an image. 
+The Aim of this project is to develop a robust image processing system for detecting and isolating blur regions within digital images using OpenCV (Open-Source Computer Vision) library. 
+The projects core functionality lies in implementing a robust blur detection algorithm capable of discerning different types of blurs such as motion blur and defocus blur.
+
+Technologies
+programming language: python
+libraries and framworks: OpenCV
+Image processing tecniques: Laplacian Operators
